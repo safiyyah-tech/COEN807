@@ -1,5 +1,5 @@
 # COEN807
-# Last-Milelogistic optimization in urban Nigeria ecosystems.
+# Last-Mile logistic optimization in urban Nigeria ecosystems.
 ## Project Overview
 This repository contains the complete, reproducible software framework for predicting
 urban last-mile delivery delays and transit  durations using historical logistics data
